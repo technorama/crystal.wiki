@@ -5,6 +5,8 @@
 
 # Phase 0.5
 * The scheduler should work with multiple threads.
+* Atomic operations (cmpxchg and atomicrmw) are necessary to make this efficient.
+* Mutexes can be used as placeholders until atomics are implemented.
 * IO issues needs to be resolved.
 
 ## Observations:
